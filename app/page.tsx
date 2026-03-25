@@ -53,7 +53,7 @@ export default function Home() {
         <div className="text-center p-6 border-b">
 
           <h2 className="text-lg font-semibold" style={{ color: "black" }}>
-            Hello! I'm Mohamed's Digital Twin
+            Hello! I'm Mohamed Amal's Digital Twin
           </h2>
           <p className="text-gray-500 text-sm">
             Ask me anything about his experience & projects
